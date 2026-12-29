@@ -1,8 +1,5 @@
 # 🚩 CTF-Playbook
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 ![CTF Playbook Banner](ctf_playbook_banner_1777800909286.png)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
